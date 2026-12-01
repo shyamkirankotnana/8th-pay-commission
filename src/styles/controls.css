@@ -45,6 +45,7 @@ input[type="number"]:focus, input[type="month"]:focus { outline: none; box-shado
   display: inline-block; margin: var(--s2) 0 0; padding: 4px 10px; font-size: 14px; font-weight: 700;
   background: var(--flamingo); color: var(--cream); border: var(--line); border-radius: 10px; transform: rotate(-1.5deg);
 }
+[hidden] { display: none !important; }
 .basic-field input[aria-invalid] { box-shadow: 6px 6px 0 var(--flamingo); }
 
 .legend-game {

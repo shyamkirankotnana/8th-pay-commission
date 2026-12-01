@@ -32,16 +32,13 @@ function reveals() {
 }
 
 function parallax() {
-  const layers = [[".layer-stars", 60], [".layer-sun", 160], [".layer-clouds", 100], [".layer-city", 50], [".layer-palms", 18]];
+  const layers = [[".layer-stars", 60]];
   layers.forEach(([sel, y]) => {
     gsap.to(sel, {
       y, ease: "none",
       scrollTrigger: { trigger: "#play", start: "top top", end: "bottom top", scrub: true }
     });
   });
-  gsap.to(".cloud-a", { x: 50, duration: 9, yoyo: true, repeat: -1, ease: "sine.inOut" });
-  gsap.to(".cloud-b", { x: -40, duration: 11, yoyo: true, repeat: -1, ease: "sine.inOut" });
-  gsap.to(".cloud-c", { x: 30, duration: 13, yoyo: true, repeat: -1, ease: "sine.inOut" });
 }
 
 function pinnedStory() {
